@@ -1,0 +1,22 @@
+{
+  "name": "ALCERA Quiz",
+  "short_name": "ALCERA",
+  "start_url": "/alcera-quiz/",
+  "scope": "/alcera-quiz/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
